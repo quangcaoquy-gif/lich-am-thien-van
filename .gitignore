@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build & PWA artifacts
+dist/
+dev-dist/
+.vercel/
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
